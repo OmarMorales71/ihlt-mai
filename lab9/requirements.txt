@@ -1,0 +1,13 @@
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.5.1%2Bcpu-cp310-cp310-linux_x86_64.whl#sha256=7f91a2200e352745d70e22396bd501448e28350fbdbd8d8b1c83037e25451150 ; sys_platform == "linux" and platform_machine == "x86_64"
+torch==2.2.2 ; sys_platform == "darwin" and platform_machine == "x86_64"
+torch==2.5.1 ; sys_platform == "win32" or platform_machine == "arm64" or platform_machine == "aarch64"
+setuptools==80.9.0
+numpy==1.26.4
+spacy==3.4.4
+spacy-experimental==0.6.4
+coreferee==1.4.1
+ipykernel
+jupyterlab
+https://github.com/explosion/spacy-experimental/releases/download/v0.6.1/en_coreference_web_trf-3.4.0a2-py3-none-any.whl
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.4.1/en_core_web_sm-3.4.1-py3-none-any.whl
+https://raw.githubusercontent.com/richardpaulhudson/coreferee/588bdb47b02ce7d0edf9a7880e91e272d296ac85/models/coreferee_model_en.zip
